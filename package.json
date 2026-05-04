@@ -1,0 +1,21 @@
+{
+  "name": "jack-portfolio",
+  "version": "1.0.0",
+  "description": "Jack's 3D Creator Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static HTML'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "portfolio",
+    "3d",
+    "design"
+  ],
+  "author": "Jack",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
